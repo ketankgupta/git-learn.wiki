@@ -1,5 +1,3 @@
-# Welcome to the git-learn wiki!
-
 # Welcome to the Clash of Clans 
 
 ## My clan name is chuddi_buddy
